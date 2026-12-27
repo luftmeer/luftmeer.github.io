@@ -1,488 +1,112 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title data-de="Fünf Konten. Drei Sekunden. | Coordination Under Scrutiny">
-      Five accounts. Three seconds. | Coordination Under Scrutiny
-    </title>
-    <meta name="description" content="Synthetic demonstration · Interactive replay in English and German" />
-    <link rel="stylesheet" href="story.css" />
-  </head>
-  <body>
-    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
-      <defs>
-        <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4L20 12 6 20Z" fill="currentColor" /></symbol>
-        <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5V19M16 5V19" stroke-width="4" /></symbol>
-        <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H4M11 5l-7 7 7 7" /></symbol>
-        <symbol id="i-next" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7" /></symbol>
-        <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v16M5 13l7 7 7-7" /></symbol>
-        <symbol id="i-person" viewBox="0 0 24 24">
-          <circle cx="12" cy="8" r="4" />
-          <path d="M4 21a8 7 0 0116 0" />
-        </symbol>
-        <symbol id="i-link" viewBox="0 0 24 24">
-          <path d="M10 14l4-4M7 11l-2 2a4.25 4.25 0 006 6l3-3M17 13l2-2a4.25 4.25 0 00-6-6l-3 3" />
-        </symbol>
-      </defs>
-    </svg>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-de="Drei Konten. Zwei Sekunden. | Coordination Under Scrutiny">Three accounts. Two seconds. | Coordination Under Scrutiny</title>
+<meta name="description" content="Private German election sample · Interactive replay in English and German">
+<link rel="stylesheet" href="story.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4L20 12 6 20Z" fill="currentColor"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5V19M16 5V19" stroke-width="4"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H4M11 5l-7 7 7 7"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v16M5 13l7 7 7-7"/></symbol>
+<symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0116 0"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14l4-4M7 11l-2 2a4.25 4.25 0 006 6l3-3M17 13l2-2a4.25 4.25 0 00-6-6l-3 3"/></symbol>
+</defs></svg>
 
-    <header>
-      <a class="skip" href="#story"><span lang="en">Skip to story</span><span lang="de">Zum Inhalt</span></a>
-      <div class="wrap">
-        <a href="#story" class="brand"
-          ><svg viewBox="0 0 40 34" fill="none" aria-hidden="true">
-            <g stroke="#9cdcf0" stroke-width="1.8">
-              <path d="M4 5C18 5 19 29 36 29M4 29C18 29 19 5 36 5M4 17H36" />
-            </g>
-            <g fill="white">
-              <circle cx="4" cy="5" r="3" />
-              <circle cx="4" cy="17" r="3" />
-              <circle cx="4" cy="29" r="3" />
-              <circle cx="36" cy="5" r="3" />
-              <circle cx="36" cy="17" r="3" />
-              <circle cx="36" cy="29" r="3" />
-            </g></svg
-          >Coordination Under Scrutiny</a
-        >
-        <nav aria-label="Story chapters" data-label-de="Kapitel">
-          <a href="#story" aria-current="location"
-            ><span lang="en">The story</span><span lang="de">Einstieg</span></a
-          >
-          <a href="#replay"><span lang="en">Replay</span><span lang="de">Verlauf</span></a>
-          <a href="#groups"><span lang="en">Groups</span><span lang="de">Gruppen</span></a>
-          <a href="#method"><span lang="en">Method</span><span lang="de">Methode</span></a>
-          <div class="language" role="group" aria-label="Language" data-label-de="Sprache">
-            <a href="?lang=en" lang="en" hreflang="en" aria-label="English">EN</a>
-            <a href="?lang=de" lang="de" hreflang="de" aria-label="Deutsch">DE</a>
-          </div>
-        </nav>
-      </div>
-    </header>
-    <main>
-      <section id="story" class="hero wrap">
-        <div>
-          <div class="eyebrow">
-            <span lang="en">Synthetic data &nbsp; / &nbsp; January 2024</span
-            ><span lang="de">Synthetische Daten &nbsp; / &nbsp; Januar 2024</span>
-          </div>
-          <h1>
-            <span lang="en">Five accounts.</span><span lang="de">Fünf Konten.</span><br /><em id="headline"
-              ><span lang="en">Three seconds.</span><span lang="de">Drei Sekunden.</span></em
-            >
-          </h1>
-          <p id="intro">
-            <span lang="en"
-              >Five simulated accounts shared the same link within three seconds. They repeated the pattern
-              across 25 days.</span
-            ><span lang="de"
-              >Fünf simulierte Konten teilten denselben Link innerhalb von drei Sekunden. Das Muster zeigte
-              sich an 25 Tagen.</span
-            >
-          </p>
-          <div class="actions">
-            <a href="#replay" class="btn" id="start"
-              ><svg class="ico" aria-hidden="true"><use href="#i-play" /></svg
-              ><span lang="en">Watch the replay</span><span lang="de">Verlauf abspielen</span></a
-            ><a class="link" href="#groups"
-              ><span lang="en">Explore 18 groups</span><span lang="de">18 Gruppen ansehen</span>
-              <svg class="ico" aria-hidden="true"><use href="#i-down" /></svg
-            ></a>
-          </div>
-        </div>
-        <figure aria-label="Explore shared links" data-label-de="Gemeinsame Links erkunden">
-          <svg id="weave" viewBox="0 0 620 342" role="img"></svg>
-          <figcaption>
-            <div class="row figure-foot">
-              <span id="example-date"></span>
-              <div class="arrows">
-                <span id="example-label" aria-live="polite"></span>
-                <button
-                  id="prior"
-                  class="circle"
-                  aria-label="Previous shared link"
-                  data-label-de="Vorheriger Link"
-                >
-                  <svg class="ico" aria-hidden="true"><use href="#i-back" /></svg>
-                </button>
-                <button id="next" class="circle" aria-label="Next shared link" data-label-de="Nächster Link">
-                  <svg class="ico" aria-hidden="true"><use href="#i-next" /></svg>
-                </button>
-              </div>
-            </div>
-            <div class="row">
-              <a class="link" id="example-evidence" href="#evidence"
-                ><span lang="en">See these five shares</span><span lang="de">Fünf Beiträge ansehen</span> ↓</a
-              ><button id="sequence"></button>
-            </div>
-          </figcaption>
-        </figure>
-      </section>
-      <noscript
-        ><div class="wrap">
-          Enable JavaScript for the interactive replay. Bitte JavaScript aktivieren, um den Verlauf
-          abzuspielen.
-        </div></noscript
-      >
-      <section id="replay">
-        <div class="wrap">
-          <div class="eyebrow">
-            01 &nbsp; / &nbsp; <span lang="en">The hourly replay</span
-            ><span lang="de">Stunde für Stunde</span>
-          </div>
-          <h2>
-            <span lang="en">When did the groups emerge?</span
-            ><span lang="de">Wann wurden die Gruppen sichtbar?</span>
-          </h2>
-          <p class="lede">
-            <span lang="en"
-              >We placed <b>18 groups</b> in a simulation of <b>72,806 link shares</b>. Could we find them as
-              the posts arrived?</span
-            ><span lang="de"
-              >In einer Simulation mit <b>72.806 Beiträgen mit Links</b> haben wir <b>18 Gruppen</b> angelegt.
-              Wann lassen sie sich anhand der Beiträge erkennen?</span
-            >
-            <span lang="en"
-              >We checked every hour for accounts that repeatedly shared the same link within a minute of each
-              other. Each pair needed five different links.</span
-            ><span lang="de"
-              >Stündlich prüften wir, welche Konten denselben Link innerhalb einer Minute teilten. Für jedes
-              Kontenpaar musste das bei mindestens fünf verschiedenen Links vorkommen.</span
-            >
-          </p>
-          <div class="chart-shell" id="hourly">
-            <div class="chart-top"><strong id="total"></strong><output for="scrub" id="clock"></output></div>
-            <div id="plot">
-              <svg id="steps" role="img"></svg>
-              <input
-                type="range"
-                min="0"
-                id="scrub"
-                aria-label="Replay hour, UTC"
-                data-label-de="Stunde im Verlauf, UTC"
-              />
-            </div>
-            <div class="controls">
-              <div class="arrows">
-                <button class="btn" id="play"></button>
-                <button
-                  class="circle"
-                  id="prev-hour"
-                  aria-label="Back one hour"
-                  data-label-de="Eine Stunde zurück"
-                >
-                  <svg class="ico" aria-hidden="true"><use href="#i-back" /></svg>
-                </button>
-                <button
-                  class="circle"
-                  id="next-hour"
-                  aria-label="Forward one hour"
-                  data-label-de="Eine Stunde vor"
-                >
-                  <svg class="ico" aria-hidden="true"><use href="#i-next" /></svg>
-                </button>
-                <select aria-label="Playback speed" data-label-de="Geschwindigkeit" id="speed">
-                  <option value="1">1×</option>
-                  <option value="2">2×</option>
-                  <option value="4">4×</option>
-                </select>
-              </div>
-              <p id="readout"></p>
-            </div>
-            <div
-              id="milestones"
-              aria-label="Jump to an hourly update"
-              data-label-de="Zu einer Stunde springen"
-            >
-              <button data-time="0">Start</button
-              ><button id="first-time">
-                <span lang="en">First group</span><span lang="de">Erste Gruppe</span></button
-              ><button id="highlight">
-                <span lang="en">Opening example</span><span lang="de">Einstiegsbeispiel</span></button
-              ><button id="final-time">
-                <span lang="en">Final result</span><span lang="de">Endergebnis</span>
-              </button>
-            </div>
-            <div id="visible"></div>
-            <p class="caption" id="replay-note"></p>
-          </div>
-          <p class="caption" style="margin-top: 16px">
-            <span lang="en"
-              >Drag the timeline or use the arrow keys. Each dot marks a group’s first detection. Each check
-              uses only posts published by that hour, assuming they were available immediately.</span
-            ><span lang="de"
-              >Ziehe den Regler oder nutze die Pfeiltasten. Jeder Punkt markiert die erste Erkennung einer
-              Gruppe. Wir berücksichtigen nur bis dahin veröffentlichte Beiträge und nehmen an, dass sie
-              sofort verfügbar waren.</span
-            >
-          </p>
-        </div>
-      </section>
-      <section id="groups">
-        <div class="wrap">
-          <div class="eyebrow">
-            02 &nbsp; / &nbsp; <span lang="en">Full-period evidence</span
-            ><span lang="de">Belege aus dem gesamten Zeitraum</span>
-          </div>
-          <h2><span lang="en">Inside the 18 groups</span><span lang="de">Die 18 Gruppen im Detail</span></h2>
-          <p class="lede">
-            <span lang="en"
-              ><b>210 of 2,210 simulated accounts</b> belonged to these groups. Together they made
-              <b>13,250 shares</b> that support the findings, about 18.2% of the sample.</span
-            ><span lang="de"
-              ><b>210 von 2.210 simulierten Konten</b> gehörten zu diesen Gruppen. Ihre
-              <b>13.250 Beiträge</b> belegen die gefundenen Muster. Das sind rund 18,2 % aller Beiträge.</span
-            >
-            <span lang="en">Choose a group to see which accounts shared which links.</span
-            ><span lang="de">Wähle eine Gruppe, um zu sehen, welche Konten welche Links teilten.</span>
-          </p>
-          <div class="explorer">
-            <div>
-              <div
-                class="group-list"
-                id="list"
-                role="group"
-                aria-label="Choose a group by detection order"
-                data-label-de="Gruppe nach Erkennungszeitpunkt wählen"
-              >
-                <div class="listhead">
-                  <span><span lang="en">Group</span><span lang="de">Gruppe</span></span
-                  ><span><span lang="en">Distinct links</span><span lang="de">Links</span></span
-                  ><span><span lang="en">Total</span><span lang="de">Anzahl</span></span>
-                </div>
-              </div>
-            </div>
-            <article id="profile" tabindex="-1">
-              <div class="tiny" id="identity"></div>
-              <h3 id="facts"></h3>
-              <p id="description"></p>
-              <div class="figures">
-                <figure>
-                  <svg id="net" viewBox="0 0 240 204" role="img"></svg>
-                  <figcaption>
-                    <span lang="en"
-                      >Each dot is an account. A line joins a pair that shared at least five different links
-                      within a minute of each other. Select a line or use the pair menu below.</span
-                    ><span lang="de"
-                      >Jeder Punkt steht für ein Konto. Eine Linie verbindet zwei Konten, die mindestens fünf
-                      verschiedene Links jeweils innerhalb einer Minute teilten. Wähle eine Linie oder ein
-                      Kontenpaar im Menü.</span
-                    >
-                  </figcaption>
-                </figure>
-                <figure>
-                  <svg id="days" viewBox="0 0 360 204" role="group"></svg>
-                  <figcaption>
-                    <span id="daily-caption"></span>
-                    <a href="#replay" id="detect-time"
-                      ><span lang="en">Replay this hour</span><span lang="de">Zu dieser Stunde</span>
-                      <svg class="ico" aria-hidden="true"><use href="#i-down" /></svg
-                    ></a>
-                  </figcaption>
-                </figure>
-              </div>
-              <details id="evidence" open>
-                <summary>
-                  <span lang="en">Inspect the supporting shares</span
-                  ><span lang="de">Einzelne Beiträge prüfen</span>
-                </summary>
-                <div class="filter">
-                  <select id="pairs" aria-label="Account pair" data-label-de="Kontenpaar"></select>
-                  <input
-                    type="search"
-                    id="search"
-                    aria-label="Filter by account, UTC time, event, post or link ID"
-                    data-label-de="Nach Konto, UTC-Zeit, Ereignis-, Beitrags- oder Link-ID filtern"
-                    placeholder="Find an ID or date"
-                  />
-                  <button id="clear">
-                    <span lang="en">Show all</span><span lang="de">Alle anzeigen</span>
-                  </button>
-                </div>
-                <p role="status" id="status"></p>
-                <div
-                  class="table"
-                  tabindex="0"
-                  role="region"
-                  aria-label="Supporting events"
-                  data-label-de="Belegende Beiträge"
-                >
-                  <table>
-                    <thead>
-                      <tr>
-                        <th>
-                          <span lang="en">Published (UTC)</span><span lang="de">Veröffentlicht (UTC)</span>
-                        </th>
-                        <th><span lang="en">Account</span><span lang="de">Konto</span></th>
-                        <th><span lang="en">Link ID</span><span lang="de">Link-ID</span></th>
-                        <th><span lang="en">Post ID</span><span lang="de">Beitrags-ID</span></th>
-                        <th><span lang="en">Event ID</span><span lang="de">Ereignis-ID</span></th>
-                      </tr>
-                    </thead>
-                    <tbody id="rows"></tbody>
-                  </table>
-                </div>
-                <div class="row">
-                  <a class="link" id="download" download
-                    ><span lang="en">Download group JSON</span
-                    ><span lang="de">Gruppendaten als JSON</span> ↓</a
-                  ><span id="finding" class="caption"></span>
-                </div>
-              </details>
-            </article>
-          </div>
-        </div>
-      </section>
-      <section id="method">
-        <div class="wrap">
-          <div class="eyebrow">
-            03 &nbsp; / &nbsp; <span lang="en">Interpretation</span><span lang="de">Einordnung</span>
-          </div>
-          <div class="method-grid">
-            <div>
-              <h2>
-                <span lang="en">Would hindsight change the result?</span
-                ><span lang="de">Was ändert der Rückblick?</span>
-              </h2>
-              <p>
-                <span lang="en"
-                  >Giving the detector the whole period at once produced
-                  <strong>the same 18 groups, with exactly the same members</strong>. The replay adds
-                  something the final list can’t show. It tells us when each pattern first had enough evidence
-                  to count.</span
-                ><span lang="de"
-                  >Die Auswertung des gesamten Zeitraums ergab
-                  <strong>dieselben 18 Gruppen mit genau denselben Mitgliedern</strong>. Der stündliche
-                  Verlauf zeigt zusätzlich, ab wann es für jede Gruppe genügend Belege gab.</span
-                >
-              </p>
-            </div>
-            <div>
-              <h3>
-                <span lang="en">What timing can tell us</span
-                ><span lang="de">Was die Zeitangaben aussagen</span>
-              </h3>
-              <p>
-                <span lang="en"
-                  >We know how the simulation works. It creates 18 groups of 5, 10 or 20 accounts. Each group
-                  shares two or five links a day, with a gap of at most 5, 30 or 60 seconds between the first
-                  and last share.</span
-                ><span lang="de"
-                  >In der Simulation kennen wir die Antwort. Es gibt 18 Gruppen mit je 5, 10 oder 20 Konten.
-                  Jede Gruppe teilt täglich zwei oder fünf Links. Zwischen dem ersten und dem letzten Beitrag
-                  zu einem Link liegen höchstens 5, 30 oder 60 Sekunden.</span
-                >
-              </p>
-              <p>
-                <span lang="en"
-                  >The simulation lets us test the method under known conditions. Real people may also share
-                  the same news at the same time. Timing alone cannot establish intent, who ran the accounts
-                  or what the links contained.</span
-                ><span lang="de"
-                  >Die Simulation prüft das Verfahren unter bekannten Bedingungen. Auch echte Menschen können
-                  dieselbe Nachricht gleichzeitig teilen. Aus den Zeitangaben allein lässt sich weder auf
-                  Absichten noch auf die Betreiber der Konten oder die Inhalte der Links schließen.</span
-                >
-              </p>
-            </div>
-          </div>
-          <details>
-            <summary>
-              <span lang="en">How we counted groups and checked the result</span
-              ><span lang="de">Wie wir Gruppen ermittelt und die Ergebnisse geprüft haben</span>
-            </summary>
-            <p>
-              <strong><span lang="en">The sample.</span><span lang="de">Die Daten.</span></strong>
-              <span lang="en"
-                >The base scenario uses seed 100. It generated 72,806 posts, 11,521 distinct links and 2,210
-                accounts from 1 to 30 January 2024. The opening example shows Group 03, which shared two links
-                a day.</span
-              ><span lang="de"
-                >Das Basisszenario mit Startwert 100 erzeugte vom 1. bis 30. Januar 2024 insgesamt 72.806
-                Beiträge, 11.521 verschiedene Links und 2.210 Konten. Das Einstiegsbeispiel zeigt Gruppe 03,
-                die täglich zwei Links teilte.</span
-              >
-            </p>
-            <p>
-              <span lang="en"
-                ><strong>Repeated timing.</strong> Two different accounts qualify as a pair when they share
-                the same link no more than 60 seconds apart on at least five distinct links. Each pair gets
-                one count per link per UTC day, using the earlier share’s date. We kept popular links and
-                frequent posters.</span
-              ><span lang="de"
-                ><strong>Wiederholungen.</strong> Ein Kontenpaar zählt, wenn beide Konten mindestens fünf
-                verschiedene Links im Abstand von jeweils höchstens 60 Sekunden teilen. Pro Paar, Link und
-                UTC-Tag zählen wir den Treffer einmal. Maßgeblich ist der frühere Beitrag. Auch beliebte Links
-                und besonders aktive Konten bleiben enthalten.</span
-              >
-            </p>
-            <p>
-              <span lang="en"
-                ><strong>Groups.</strong> The Louvain algorithm groups accounts by the strength of those
-                connections. A reported group needs at least three accounts, three different links and two
-                active UTC days. Only connected pairs must meet the timing rule. Different members can share
-                different links.</span
-              ><span lang="de"
-                ><strong>Gruppen.</strong> Der Louvain-Algorithmus ordnet Konten nach der Stärke ihrer
-                Verbindungen zu Gruppen. Eine Gruppe braucht mindestens drei Konten, drei verschiedene Links
-                und zwei aktive UTC-Tage. Die Zeitregel gilt für verbundene Paare. Die Mitglieder müssen nicht
-                alle dieselben Links teilen.</span
-              >
-            </p>
-            <p>
-              <strong><span lang="en">Time.</span><span lang="de">Zeitverlauf.</span></strong>
-              <span lang="en">We checked 720 times, from 1 January at 01:00 to 31 January at 00:00 UTC.</span
-              ><span lang="de"
-                >Die 720 Prüfungen liefen vom 1. Januar um 01:00 Uhr bis zum 31. Januar um 00:00 Uhr
-                UTC.</span
-              >
-              <span lang="en"
-                >We assumed posts were available when published. At every check, we recalculated groups using
-                only posts available by then. A group can qualify days after its first supporting share.</span
-              ><span lang="de"
-                >Wir nahmen an, dass Beiträge ab der Veröffentlichung verfügbar waren. Zu jeder vollen Stunde
-                berechneten wir die Gruppen aus allen bis dahin vorliegenden Beiträgen neu. Zwischen dem
-                ersten Beitrag und der Erkennung einer Gruppe können Tage liegen.</span
-              >
-            </p>
-            <p>
-              <span lang="en"
-                ><strong>Comparison.</strong> We matched groups when at least half the accounts in either
-                group belonged to both. All 18 final pairs had 100% overlap. No group closed.</span
-              ><span lang="de"
-                ><strong>Vergleich.</strong> Zwei Gruppen galten als Treffer, wenn mindestens die Hälfte aller
-                Konten aus beiden Gruppen in beiden vorkam. Bei allen 18 Gruppen betrug die Übereinstimmung am
-                Ende 100 %. Keine Gruppe fiel im Verlauf weg.</span
-              >
-            </p>
-            <p>
-              <strong><span lang="en">Source record.</span><span lang="de">Datenquelle.</span></strong>
-              <span lang="en">Replay</span><span lang="de">Verlauf</span> <code>f9e75f9e7e8a1ff9</code>
-              <span lang="en">and full-period analysis</span><span lang="de">und Gesamtauswertung</span>
-              <code>f669fe29031f1185</code>.
-              <span lang="en"
-                >Groups are numbered here in order of first detection, starting at 1. Each evidence table also
-                gives the original finding number.</span
-              ><span lang="de"
-                >Die Nummerierung beginnt bei 1 und folgt der Reihenfolge der ersten Erkennung. Unter jeder
-                Tabelle steht auch die ursprüngliche Befundnummer.</span
-              >
-            </p>
-          </details>
-        </div>
-      </section>
-    </main>
-    <footer>
-      <div class="wrap row">
-        <span
-          ><span lang="en">Synthetic data only · Base scenario · Seed 100 · January 2024</span
-          ><span lang="de"
-            >Ausschließlich synthetische Daten · Basisszenario · Startwert 100 · Januar 2024</span
-          ></span
-        ><a href="#story"><span lang="en">Back to top</span><span lang="de">Nach oben</span> ↑</a>
-      </div>
-    </footer>
-    <script src="replay.js"></script>
-    <script src="story.js"></script>
-  </body>
-</html>
+<header><a class="skip" href="#story"><span lang="en">Skip to story</span><span lang="de">Zum Inhalt</span></a><div class="wrap">
+<a href="#story" class="brand"><svg viewBox="0 0 40 34" fill="none" aria-hidden="true"><g stroke="#9cdcf0" stroke-width="1.8"><path d="M4 5C18 5 19 29 36 29M4 29C18 29 19 5 36 5M4 17H36"/></g><g fill="white"><circle cx="4" cy="5" r="3"/><circle cx="4" cy="17" r="3"/><circle cx="4" cy="29" r="3"/><circle cx="36" cy="5" r="3"/><circle cx="36" cy="17" r="3"/><circle cx="36" cy="29" r="3"/></g></svg>Coordination Under Scrutiny</a>
+<nav aria-label="Story chapters" data-label-de="Kapitel">
+<a href="#story" aria-current="location"><span lang="en">The story</span><span lang="de">Einstieg</span></a>
+<a href="#replay"><span lang="en">Replay</span><span lang="de">Verlauf</span></a>
+<a href="#groups"><span lang="en">Groups</span><span lang="de">Gruppen</span></a>
+<a href="#method"><span lang="en">Method</span><span lang="de">Methode</span></a>
+<div class="language" role="group" aria-label="Language" data-label-de="Sprache">
+<a href="?lang=en" lang="en" hreflang="en" aria-label="English">EN</a>
+<a href="?lang=de" lang="de" hreflang="de" aria-label="Deutsch">DE</a>
+</div></nav></div></header>
+<main>
+<section id="story" class="hero wrap">
+<div><div class="eyebrow"><span lang="en">German election sample &nbsp; / &nbsp; Aug–Sep 2021</span><span lang="de">Bundestagswahl · Stichprobe &nbsp; / &nbsp; Aug.–Sept. 2021</span></div>
+<h1><span lang="en">Three accounts.</span><span lang="de">Drei Konten.</span><br><em id="headline"><span lang="en">Two seconds.</span><span lang="de">Zwei Sekunden.</span></em></h1>
+<p id="intro"><span lang="en">Three Facebook accounts shared the same link one second apart. They shared 28 different links across 16 days.</span><span lang="de">Drei Facebook-Konten teilten denselben Link im Abstand von je einer Sekunde. An 16 Tagen teilten sie 28 verschiedene Links.</span></p>
+<div class="actions"><a href="#replay" class="btn" id="start"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg><span lang="en">Watch the replay</span><span lang="de">Verlauf abspielen</span></a><a class="link" href="#groups"><span lang="en">Explore 11 groups</span><span lang="de">11 Gruppen ansehen</span> <svg class="ico" aria-hidden="true"><use href="#i-down"/></svg></a></div>
+</div>
+<figure aria-label="Explore shared links" data-label-de="Gemeinsame Links erkunden">
+<svg id="weave" viewBox="0 0 620 342" role="img"></svg>
+<figcaption><div class="row figure-foot">
+<span id="example-date"></span><div class="arrows"><span id="example-label" aria-live="polite"></span>
+<button id="prior" class="circle" aria-label="Previous shared link" data-label-de="Vorheriger Link"><svg class="ico" aria-hidden="true"><use href="#i-back"/></svg></button>
+<button id="next" class="circle" aria-label="Next shared link" data-label-de="Nächster Link"><svg class="ico" aria-hidden="true"><use href="#i-next"/></svg></button>
+</div></div>
+<div class="row"><a class="link" id="example-evidence" href="#evidence"><span lang="en">See these three shares</span><span lang="de">Drei Beiträge ansehen</span> ↓</a><button id="sequence"></button></div>
+</figcaption></figure>
+</section>
+<noscript><div class="wrap">Enable JavaScript for the interactive replay. Bitte JavaScript aktivieren, um den Verlauf abzuspielen.</div></noscript>
+<section id="replay"><div class="wrap">
+<div class="eyebrow">01 &nbsp; / &nbsp; <span lang="en">The hourly replay</span><span lang="de">Stunde für Stunde</span></div>
+<h2><span lang="en">When did the groups emerge?</span><span lang="de">Wann wurden die Gruppen sichtbar?</span></h2>
+<p class="lede"><span lang="en">The trio was the first of <b>11 groups</b> we found among <b>20,935 link shares</b> on Facebook and Twitter.</span><span lang="de">Das Trio war die erste von <b>11 Gruppen</b>, die wir in <b>20.935 Beiträgen mit Links</b> auf Facebook und Twitter fanden.</span> <span lang="en">We checked every hour for accounts that repeatedly shared the same link within a minute of each other. Each pair needed five different links.</span><span lang="de">Stündlich prüften wir, welche Konten denselben Link innerhalb einer Minute teilten. Für jedes Kontenpaar musste das bei mindestens fünf verschiedenen Links vorkommen.</span></p>
+<div class="chart-shell" id="hourly">
+<div class="chart-top"><strong id="total"></strong><output for="scrub" id="clock"></output></div>
+<div id="plot"><svg id="steps" role="img"></svg>
+<input type="range" min="0" id="scrub" aria-label="Replay hour, UTC" data-label-de="Stunde im Verlauf, UTC"></div>
+<div class="controls"><div class="arrows">
+<button class="btn" id="play"></button>
+<button class="circle" id="prev-hour" aria-label="Back one hour" data-label-de="Eine Stunde zurück"><svg class="ico" aria-hidden="true"><use href="#i-back"/></svg></button>
+<button class="circle" id="next-hour" aria-label="Forward one hour" data-label-de="Eine Stunde vor"><svg class="ico" aria-hidden="true"><use href="#i-next"/></svg></button>
+<select aria-label="Playback speed" data-label-de="Geschwindigkeit" id="speed"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select>
+</div><p id="readout"></p></div>
+<div id="milestones" aria-label="Jump to an hourly update" data-label-de="Zu einer Stunde springen">
+<button data-time="0">Start</button><button id="first-time"><span lang="en">First group</span><span lang="de">Erste Gruppe</span></button><button id="highlight"><span lang="en">Three in four hours</span><span lang="de">Drei in vier Stunden</span></button><button id="final-time"><span lang="en">Final result</span><span lang="de">Endergebnis</span></button>
+</div>
+<div id="visible"></div><p class="caption" id="replay-note"></p>
+</div>
+<p class="caption" style="margin-top:16px"><span lang="en">Drag the timeline or use the arrow keys. Each dot marks a group’s first detection. Each check uses only posts published by that hour, assuming they were available immediately.</span><span lang="de">Ziehe den Regler oder nutze die Pfeiltasten. Jeder Punkt markiert die erste Erkennung einer Gruppe. Wir berücksichtigen nur bis dahin veröffentlichte Beiträge und nehmen an, dass sie sofort verfügbar waren.</span></p>
+</div></section>
+<section id="groups"><div class="wrap">
+<div class="eyebrow">02 &nbsp; / &nbsp; <span lang="en">Full-period evidence</span><span lang="de">Belege aus dem gesamten Zeitraum</span></div>
+<h2><span lang="en">Inside the 11 groups</span><span lang="de">Die 11 Gruppen im Detail</span></h2>
+<p class="lede"><span lang="en">Only <b>57 of 9,055 accounts</b> belonged to these groups. Together they made <b>668 shares</b> that support the findings, about 3.2% of the sample.</span><span lang="de">Nur <b>57 von 9.055 Konten</b> gehörten zu diesen Gruppen. Ihre <b>668 Beiträge</b> belegen die gefundenen Muster. Das sind rund 3,2 % der Stichprobe.</span> <span lang="en">Choose a group to see which accounts shared which links.</span><span lang="de">Wähle eine Gruppe, um zu sehen, welche Konten welche Links teilten.</span></p>
+<div class="explorer">
+<div><div class="group-list" id="list" role="group" aria-label="Choose a group by detection order" data-label-de="Gruppe nach Erkennungszeitpunkt wählen"><div class="listhead"><span><span lang="en">Group</span><span lang="de">Gruppe</span></span><span><span lang="en">Distinct links</span><span lang="de">Links</span></span><span><span lang="en">Total</span><span lang="de">Anzahl</span></span></div></div></div>
+<article id="profile" tabindex="-1">
+<div class="tiny" id="identity"></div><h3 id="facts"></h3><p id="description"></p>
+<div class="figures">
+<figure><svg id="net" viewBox="0 0 240 204" role="img"></svg><figcaption><span lang="en">Each dot is an account. A line joins a pair that shared at least five different links within a minute of each other. Select a line or use the pair menu below.</span><span lang="de">Jeder Punkt steht für ein Konto. Eine Linie verbindet zwei Konten, die mindestens fünf verschiedene Links jeweils innerhalb einer Minute teilten. Wähle eine Linie oder ein Kontenpaar im Menü.</span></figcaption></figure>
+<figure><svg id="days" viewBox="0 0 360 204" role="group"></svg><figcaption><span id="daily-caption"></span> <a href="#replay" id="detect-time"><span lang="en">Replay this hour</span><span lang="de">Zu dieser Stunde</span> <svg class="ico" aria-hidden="true"><use href="#i-down"/></svg></a></figcaption></figure>
+</div>
+<details id="evidence" open><summary><span lang="en">Inspect the supporting shares</span><span lang="de">Einzelne Beiträge prüfen</span></summary>
+<div class="filter"><select id="pairs" aria-label="Account pair" data-label-de="Kontenpaar"></select>
+<input type="search" id="search" aria-label="Filter by account, UTC time, event, post or link ID" data-label-de="Nach Konto, UTC-Zeit, Ereignis-, Beitrags- oder Link-ID filtern" placeholder="Find an ID or date">
+<button id="clear"><span lang="en">Show all</span><span lang="de">Alle anzeigen</span></button></div>
+<p role="status" id="status"></p>
+<div class="table" tabindex="0" role="region" aria-label="Supporting events" data-label-de="Belegende Beiträge">
+<table><thead><tr><th><span lang="en">Published (UTC)</span><span lang="de">Veröffentlicht (UTC)</span></th><th><span lang="en">Account</span><span lang="de">Konto</span></th><th><span lang="en">Link ID</span><span lang="de">Link-ID</span></th><th><span lang="en">Post ID</span><span lang="de">Beitrags-ID</span></th><th><span lang="en">Event ID</span><span lang="de">Ereignis-ID</span></th></tr></thead><tbody id="rows"></tbody></table>
+</div>
+<div class="row"><a class="link" id="download" download><span lang="en">Download group JSON</span><span lang="de">Gruppendaten als JSON</span> ↓</a><span id="finding" class="caption"></span></div>
+</details>
+</article></div></div></section>
+<section id="method"><div class="wrap">
+<div class="eyebrow">03 &nbsp; / &nbsp; <span lang="en">Interpretation</span><span lang="de">Einordnung</span></div>
+<div class="method-grid"><div><h2><span lang="en">Would hindsight change the result?</span><span lang="de">Was ändert der Rückblick?</span></h2>
+<p><span lang="en">Giving the detector the whole period at once produced <strong>the same 11 groups, with exactly the same members</strong>. The replay adds something the final list can’t show. It tells us when each pattern first had enough evidence to count.</span><span lang="de">Die Auswertung des gesamten Zeitraums ergab <strong>dieselben 11 Gruppen mit genau denselben Mitgliedern</strong>. Der stündliche Verlauf zeigt zusätzlich, ab wann es für jede Gruppe genügend Belege gab.</span></p></div>
+<div><h3><span lang="en">What timing can tell us</span><span lang="de">Was die Zeitangaben aussagen</span></h3>
+<p><span lang="en">Both analyses used the same rules and ultimately saw the same posts. Their agreement shows consistency. We have no independent way to verify whether any of these accounts planned to post together.</span><span lang="de">Beide Analysen nutzten dieselben Regeln und am Ende dieselben Beiträge. Dass sie übereinstimmen, zeigt, wie konsistent das Verfahren ist. Ob sich die Konten abgesprochen haben, können wir nicht unabhängig prüfen.</span></p><p><span lang="en">People reacting to breaking news can share links at similar times. The timestamps alone cannot tell us why people posted, who ran the accounts or what the links contained.</span><span lang="de">Auch aktuelle Nachrichten können dazu führen, dass viele Menschen zeitgleich denselben Link teilen. Die Zeitangaben allein verraten uns weder die Absichten noch die Betreiber der Konten oder die Inhalte der Links.</span></p></div></div>
+<details><summary><span lang="en">How we counted groups and checked the result</span><span lang="de">Wie wir Gruppen ermittelt und die Ergebnisse geprüft haben</span></summary>
+<p><strong><span lang="en">The sample.</span><span lang="de">Die Daten.</span></strong> <span lang="en">CooRTweet’s <i>german_elections_sample</i> contains 20,935 shares of 5,887 anonymized links by 9,055 Facebook and Twitter accounts between 15 August and 7 September 2021 UTC. We have link IDs and publication times. The sample does not cover all election activity.</span><span lang="de">Die CooRTweet-Stichprobe <i>german_elections_sample</i> enthält 20.935 Beiträge von 9.055 Facebook- und Twitter-Konten mit 5.887 anonymisierten Links vom 15. August bis 7. September 2021 (UTC). Uns liegen Link-IDs und Veröffentlichungszeiten vor. Die Stichprobe erfasst nur einen Teil des Wahlgeschehens.</span></p>
+<p><span lang="en"><strong>Repeated timing.</strong> Two different accounts qualify as a pair when they share the same link no more than 60 seconds apart on at least five distinct links. Each pair gets one count per link per UTC day, using the earlier share’s date. We kept popular links and frequent posters.</span><span lang="de"><strong>Wiederholungen.</strong> Ein Kontenpaar zählt, wenn beide Konten mindestens fünf verschiedene Links im Abstand von jeweils höchstens 60 Sekunden teilen. Pro Paar, Link und UTC-Tag zählen wir den Treffer einmal. Maßgeblich ist der frühere Beitrag. Auch beliebte Links und besonders aktive Konten bleiben enthalten.</span></p>
+<p><span lang="en"><strong>Groups.</strong> The Louvain algorithm groups accounts by the strength of those connections. A reported group needs at least three accounts, three different links and two active UTC days. Only connected pairs must meet the timing rule. Different members can share different links.</span><span lang="de"><strong>Gruppen.</strong> Der Louvain-Algorithmus ordnet Konten nach der Stärke ihrer Verbindungen zu Gruppen. Eine Gruppe braucht mindestens drei Konten, drei verschiedene Links und zwei aktive UTC-Tage. Die Zeitregel gilt für verbundene Paare. Die Mitglieder müssen nicht alle dieselben Links teilen.</span> <span lang="en">The 11 groups together cover 183 distinct links, some shared across groups.</span><span lang="de">Insgesamt teilten die 11 Gruppen 183 verschiedene Links. Manche Links tauchen in mehreren Gruppen auf.</span></p>
+<p><strong><span lang="en">Time.</span><span lang="de">Zeitverlauf.</span></strong> <span lang="en">The replay ran from 15 August at 23:00 to 8 September at 00:00 UTC, with 554 hourly checks.</span><span lang="de">Die 554 stündlichen Prüfungen liefen vom 15. August um 23:00 Uhr bis zum 8. September um 00:00 Uhr UTC.</span> <span lang="en">We assumed posts were available when published. At every check, we recalculated groups using only posts available by then. A group can qualify days after its first supporting share.</span><span lang="de">Wir nahmen an, dass Beiträge ab der Veröffentlichung verfügbar waren. Zu jeder vollen Stunde berechneten wir die Gruppen aus allen bis dahin vorliegenden Beiträgen neu. Zwischen dem ersten Beitrag und der Erkennung einer Gruppe können Tage liegen.</span></p>
+<p><span lang="en"><strong>Comparison.</strong> We matched groups when at least half the accounts in either group belonged to both. All 11 final pairs had 100% overlap. No group closed.</span><span lang="de"><strong>Vergleich.</strong> Zwei Gruppen galten als Treffer, wenn mindestens die Hälfte aller Konten aus beiden Gruppen in beiden vorkam. Bei allen 11 Gruppen betrug die Übereinstimmung am Ende 100 %. Keine Gruppe fiel im Verlauf weg.</span> <span lang="en">We used the first ten calendar days to choose the rules, then kept those rules fixed. The same early days supplied history for the rest of the replay.</span><span lang="de">Anhand der ersten zehn Kalendertage legten wir die Regeln fest. Sie blieben danach unverändert. Die Beiträge dieser Tage blieben im weiteren Verlauf berücksichtigt.</span></p>
+<p><strong><span lang="en">Source record.</span><span lang="de">Datenquelle.</span></strong> <span lang="en">Replay</span><span lang="de">Verlauf</span> <code>71f9da61f5de1807</code> <span lang="en">and full-period analysis</span><span lang="de">und Gesamtauswertung</span> <code>8ab425f5b285fc03</code>. <span lang="en">Groups are numbered here in order of first detection, starting at 1. Each evidence table also gives the original finding number.</span><span lang="de">Die Nummerierung beginnt bei 1 und folgt der Reihenfolge der ersten Erkennung. Unter jeder Tabelle steht auch die ursprüngliche Befundnummer.</span> <span lang="en">The opening example is the first group’s earliest supporting link.</span><span lang="de">Das Einstiegsbeispiel zeigt den ersten gemeinsamen Link der ersten Gruppe.</span></p>
+</details></div></section>
+</main>
+<footer><div class="wrap row"><span><span lang="en">Real data · CooRTweet German election sample · 2021<br>Local review only. The source license is unresolved. Please keep this file private.</span><span lang="de">Reale Daten · CooRTweet-Stichprobe zur Bundestagswahl 2021<br>Nur zur lokalen Ansicht. Die Lizenz ist ungeklärt. Bitte diese Datei nicht veröffentlichen.</span></span><a href="#story"><span lang="en">Back to top</span><span lang="de">Nach oben</span> ↑</a></div></footer>
+<script src="replay.js"></script>
+<script src="story.js"></script>
+</body></html>
